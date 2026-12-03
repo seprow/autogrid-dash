@@ -1,21 +1,5 @@
 /* ===== VARIABLES ===== */
 :root {
-    --bg: #071426;
-    --bg-card: #0d223d;
-    --bg-sidebar: #081b33;
-    --text: #ffffff;
-    --text-muted: #9aa4b2;
-    --card-hover: #112a4a;
-    --sidebar_hover: #1e3a5f;
-    --sidebar_active: #2563eb;
-    --primary: #3b82f6;
-    --success: #22c55e;
-    --warning: #f59e0b;
-    --danger: #ef4444;
-    --purple: #8b5cf6;
-    --cyan: #06b6d4;
-    --pink: #ec4899;
-    --indigo: #6366f1;
     --sidebar-width: 280px;
 
     /* FONT */
@@ -355,9 +339,3 @@ body {
     }
 }
 
-
-/* KPI visibility control */
-.kpi-controls { display:flex; justify-content:flex-end; align-items:center; gap:12px; margin-bottom:12px; color:var(--text-muted); font-size:12px; }
-.kpi-visibility-control { display:inline-flex; align-items:center; }
-.kpi-visibility-option { display:inline-flex; align-items:center; gap:7px; cursor:pointer; }
-.kpi-visibility-input { accent-color:var(--primary); }

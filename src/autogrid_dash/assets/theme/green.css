@@ -1,0 +1,18 @@
+.app.theme-green {
+    --bg: #071C19;
+    --bg-card: #10332C;
+    --bg-sidebar: #0A2621;
+    --text: #FFFFFF;
+    --text-muted: #9ABCB1;
+    --card-hover: #174238;
+    --sidebar_hover: #205749;
+    --sidebar_active: #059669;
+    --primary: #10B981;
+    --success: #34D399;
+    --warning: #FBBF24;
+    --danger: #F87171;
+    --purple: #A78BFA;
+    --cyan: #22D3EE;
+    --pink: #F472B6;
+    --indigo: #818CF8;
+}

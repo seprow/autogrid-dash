@@ -12,8 +12,10 @@ from autogrid_dash.pages import Page, PageRegistry, DefaultPage
 
 class Dashboard:
     
-    def __init__(self, config=None, kpi=None):
+    def __init__(self, config=None, kpi=None, theme="default"):
         self.config = config if config else DashboardConfig()
+        self.theme = theme
+
         self.app = Dash(__name__, external_stylesheets=[dbc.themes.BOOTSTRAP])
         self.kpi_data = kpi
         self.page_registry = PageRegistry(self.config)
@@ -68,7 +70,8 @@ class Dashboard:
         
         self.app.layout = html.Div(
             [sidebar, main_content],
-            className="layout"
+            id="app-root",
+            className=f"app theme-{self.theme} layout"
         )
     
 

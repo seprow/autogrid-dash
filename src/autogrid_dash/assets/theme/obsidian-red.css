@@ -1,0 +1,18 @@
+.app.theme-obsidian-red {
+    --bg: #171113;
+    --bg-card: #27191D;
+    --bg-sidebar: #1E1418;
+    --text: #FFFFFF;
+    --text-muted: #B9A3A8;
+    --card-hover: #382126;
+    --sidebar_hover: #492A32;
+    --sidebar_active: #DC2626;
+    --primary: #F43F5E;
+    --success: #4ADE80;
+    --warning: #FBBF24;
+    --danger: #EF4444;
+    --purple: #C084FC;
+    --cyan: #22D3EE;
+    --pink: #FB7185;
+    --indigo: #818CF8;
+}

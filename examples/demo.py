@@ -35,7 +35,7 @@ kpis = [
 
 
 if __name__ == "__main__":
-    dashboard = Dashboard(config=Config(), kpi=kpis)
+    dashboard = Dashboard(config=Config(), kpi=kpis, theme='default')
     # print(dashboard.page_registry.get_all_page_ids())
 
     dashboard.register_custom_page("overview", OverviewPage)

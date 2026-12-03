@@ -1,0 +1,18 @@
+.app.theme-purple {
+    --bg: #130D26;
+    --bg-card: #21163D;
+    --bg-sidebar: #190F32;
+    --text: #FFFFFF;
+    --text-muted: #B5A9CC;
+    --card-hover: #2D2050;
+    --sidebar_hover: #38265F;
+    --sidebar_active: #9333EA;
+    --primary: #A855F7;
+    --success: #34D399;
+    --warning: #FBBF24;
+    --danger: #FB7185;
+    --purple: #C084FC;
+    --cyan: #22D3EE;
+    --pink: #F472B6;
+    --indigo: #818CF8;
+}

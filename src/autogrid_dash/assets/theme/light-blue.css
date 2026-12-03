@@ -1,0 +1,22 @@
+.app.theme-light-blue {
+    --bg: #f1f5f9;
+    --bg-card: #ffffff;
+    --bg-sidebar: #e2e8f0;
+
+    --text: #0f172a;
+    --text-muted: #64748b;
+
+    --card-hover: #e2e8f0;
+    --sidebar_hover: #cbd5e1;
+    --sidebar_active: #2563eb;
+
+    --primary: #2563eb;
+    --success: #16a34a;
+    --warning: #d97706;
+    --danger: #dc2626;
+
+    --purple: #7c3aed;
+    --cyan: #0891b2;
+    --pink: #db2777;
+    --indigo: #4f46e5;
+}

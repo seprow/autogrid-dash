@@ -14,7 +14,7 @@ family = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Vazirmatn', 
 
 table = html.Div(
     style={
-        'background': '#071426',
+        'background': 'var(--bg)',
         'minHeight': '100vh',
         'padding': '40px',
         'fontFamily': family
@@ -22,7 +22,7 @@ table = html.Div(
     children=[
         html.H1(
             '',
-            style={'color': '#38bdf8', 'textAlign': 'center', 'marginBottom': '30px'}
+            style={'color': 'var(--text)', 'textAlign': 'center', 'marginBottom': '30px'}
         ),
         
         dash_table.DataTable(
@@ -34,16 +34,16 @@ table = html.Div(
                 'overflowX': 'auto',
                 'borderRadius': '16px',
                 'backdropFilter': 'blur(12px)',
-                'background': 'rgba(15, 23, 42, 0.5)',
-                'border': '1px solid rgba(56, 189, 248, 0.2)'
+                'background': 'var(--bg-card)',
+                'border': '1px solid var(--bg-sidebar)'
             },
             
             style_header={
-                'backgroundColor': 'rgba(56, 189, 248, 0.15)',
-                'color': '#38bdf8',
+                'backgroundColor': 'var(--bg-card)',
+                'color': 'var(--text)',
                 'fontWeight': 'bold',
                 'textAlign': 'center',
-                'border': '1px solid rgba(56, 189, 248, 0.2)',
+                'border': '1px solid var(--bg-sidebar)',
                 'fontFamily': family,
                 'fontSize': '14px'
             },
@@ -51,7 +51,7 @@ table = html.Div(
             style_cell={
                 'textAlign': 'center',
                 'backgroundColor': 'rgba(30, 41, 59, 0.4)',
-                'color': '#e2e8f0',
+                'color': 'var(--text)',
                 'border': '1px solid rgba(255, 255, 255, 0.05)',
                 'padding': '12px',
                 'fontFamily': family,
